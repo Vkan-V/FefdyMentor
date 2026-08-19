@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hwRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hw_screen_bg">
+
+    <!-- Toolbar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_cr_toolbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:padding="10dp"
+            android:src="@drawable/ic_arrow_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/homework_title"
+            android:textColor="@color/hw_label"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="20dp">
+
+            <!-- Standard -->
+            <LinearLayout style="@style/HwLabelRow">
+                <TextView style="@style/HwFieldLabel" android:text="@string/hw_standard" />
+                <TextView style="@style/HwRequiredStar" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/fieldStandard" style="@style/HwFieldBox">
+                <TextView
+                    android:id="@+id/tvStandard"
+                    style="@style/HwFieldValue"
+                    android:text="@string/hw_select_standard"
+                    android:textColor="@color/hw_placeholder" />
+                <ImageView style="@style/HwFieldChevron" />
+            </LinearLayout>
+
+            <!-- Subject -->
+            <LinearLayout style="@style/HwLabelRow" android:layout_marginTop="18dp">
+                <TextView style="@style/HwFieldLabel" android:text="@string/hw_subject" />
+                <TextView style="@style/HwRequiredStar" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/fieldSubject" style="@style/HwFieldBox">
+                <TextView
+                    android:id="@+id/tvSubject"
+                    style="@style/HwFieldValue"
+                    android:text="@string/hw_select_subject"
+                    android:textColor="@color/hw_placeholder" />
+                <ImageView style="@style/HwFieldChevron" />
+            </LinearLayout>
+
+            <!-- Book type -->
+            <LinearLayout style="@style/HwLabelRow" android:layout_marginTop="18dp">
+                <TextView style="@style/HwFieldLabel" android:text="@string/hw_book_type" />
+                <TextView style="@style/HwRequiredStar" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/fieldBookType" style="@style/HwFieldBox">
+                <TextView
+                    android:id="@+id/tvBookType"
+                    style="@style/HwFieldValue"
+                    android:text="@string/hw_select_book_type"
+                    android:textColor="@color/hw_placeholder" />
+                <ImageView style="@style/HwFieldChevron" />
+            </LinearLayout>
+
+            <!-- Chapter -->
+            <LinearLayout style="@style/HwLabelRow" android:layout_marginTop="18dp">
+                <TextView style="@style/HwFieldLabel" android:text="@string/hw_chapter" />
+                <TextView style="@style/HwRequiredStar" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/fieldChapter" style="@style/HwFieldBox">
+                <TextView
+                    android:id="@+id/tvChapter"
+                    style="@style/HwFieldValue"
+                    android:text="@string/hw_select_chapter"
+                    android:textColor="@color/hw_placeholder" />
+                <ProgressBar
+                    android:id="@+id/progressChapter"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:visibility="gone" />
+                <ImageView android:id="@+id/chevronChapter" style="@style/HwFieldChevron" />
+            </LinearLayout>
+
+            <!-- Attach image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/HwFieldLabel"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/hw_attach_image" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hw_attach_optional"
+                    android:textColor="@color/hw_placeholder"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Attach empty (dashed coral) -->
+            <LinearLayout
+                android:id="@+id/attachEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_hw_attach"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingVertical="20dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_add"
+                    app:tint="@color/hw_attach_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/hw_choose_file"
+                    android:textColor="@color/hw_attach_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Attached image (filled) -->
+            <LinearLayout
+                android:id="@+id/attachedCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_hw_field"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="12dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:id="@+id/ivThumb"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@drawable/bg_send_icon_circle"
+                    android:contentDescription="@null"
+                    android:padding="11dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_file" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvAttachedName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="middle"
+                        android:maxLines="1"
+                        android:textColor="@color/hw_value"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        tools:text="Question-paper.png" />
+
+                    <TextView
+                        android:id="@+id/tvAttachedSize"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/hw_placeholder"
+                        android:textSize="13sp"
+                        tools:text="640 KB" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivRemoveImage"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/cd_remove_image"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_close" />
+            </LinearLayout>
+
+            <!-- Submission date -->
+            <LinearLayout style="@style/HwLabelRow" android:layout_marginTop="18dp">
+                <TextView style="@style/HwFieldLabel" android:text="@string/hw_submission_date" />
+                <TextView style="@style/HwRequiredStar" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/fieldDate" style="@style/HwFieldBox">
+                <TextView
+                    android:id="@+id/tvDate"
+                    style="@style/HwFieldValue"
+                    android:text="@string/hw_select_date"
+                    android:textColor="@color/hw_placeholder" />
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@string/cd_hw_calendar"
+                    android:src="@drawable/ic_nav_calendar"
+                    app:tint="@color/hw_chevron" />
+            </LinearLayout>
+
+            <include
+                android:id="@+id/calendarInclude"
+                layout="@layout/view_hw_calendar" />
+
+            <!-- Message -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView style="@style/HwFieldLabel" android:text="@string/hw_message" />
+                    <TextView style="@style/HwRequiredStar" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvMessageCounter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/hw_placeholder"
+                    android:textSize="13sp"
+                    tools:text="0/300" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/messageCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_hw_field"
+                android:orientation="vertical"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="10dp">
+
+                <EditText
+                    android:id="@+id/etMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:gravity="top"
+                    android:hint="@string/hw_message_hint"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:maxLength="300"
+                    android:minLines="4"
+                    android:textColor="@color/hw_value"
+                    android:textColorHint="@color/hw_placeholder"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!-- Mandatory toggle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_hw_field"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="14dp">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchMandatory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hw_mandatory_title"
+                        android:textColor="@color/hw_label"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hw_mandatory_sub"
+                        android:textColor="@color/hw_toggle_sub"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Validation banner -->
+            <TextView
+                android:id="@+id/tvValidation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_hw_error_banner"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="12dp"
+                android:textColor="@color/hw_error_text"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                tools:text="⚠ Please choose a submission date."
+                tools:visibility="visible" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- Bottom: Assign -->
+    <FrameLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAssign"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_login_button"
+            android:stateListAnimator="@null"
+            android:text="@string/hw_assign"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressAssign"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/white"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

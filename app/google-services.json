@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739381100699",
+    "project_id": "fefdy-mentor",
+    "storage_bucket": "fefdy-mentor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739381100699:android:947e24e81d120f0dc7463e",
+        "android_client_info": {
+          "package_name": "com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfUpElT3D6rySwHmMe3ir6__zTYUUuvoI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

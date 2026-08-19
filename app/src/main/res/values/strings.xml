@@ -1,0 +1,399 @@
+<resources>
+    <string name="app_name">Fefdy Mentor</string>
+
+    <!-- Push notification channel (core/notification/PushMessagingService) -->
+    <string name="notification_channel_name">Notifications</string>
+    <string name="notification_channel_description">Alerts sent from the school</string>
+
+    <!-- Error states (central; used by ErrorStateHelper) -->
+    <string name="error_network">No internet connection. Please check your network and try again.</string>
+    <string name="error_timeout">The request timed out. Please try again.</string>
+    <string name="error_server">Something went wrong on our end. Please try again shortly.</string>
+    <string name="error_unauthorized">Your session has expired. Please sign in again.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+
+    <!-- Forced logout (401 on any authenticated endpoint) -->
+    <string name="force_logout_message">Your account has already logged in another device, so we logout your account from here</string>
+    <string name="force_logout_ok">OK</string>
+
+    <!-- Error actions -->
+    <string name="action_retry">Retry</string>
+    <string name="action_sign_in_again">Sign in again</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Login screen -->
+    <string name="login_title">LOGIN</string>
+    <string name="login_subtitle">Login with your account</string>
+    <string name="login_label_username">Username</string>
+    <string name="login_label_password">Password</string>
+    <string name="login_hint_username">vkanvsolutions@gmail.com</string>
+    <string name="login_hint_password">**********</string>
+    <string name="login_forgot_password">Forgot Password</string>
+    <string name="login_action">Login</string>
+    <string name="login_forgot_coming_soon">Forgot password is coming soon.</string>
+
+    <!-- Login field icons (content descriptions) -->
+    <string name="cd_username_icon">Username</string>
+    <string name="cd_password_icon">Password</string>
+    <string name="cd_header_image">Decorative header</string>
+
+    <!-- Login validation -->
+    <string name="error_username_required">Username is required</string>
+    <string name="error_username_too_short">Username must be more than 3 characters</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_too_short">Password must be more than 3 characters</string>
+
+    <!-- Force-login (multi-device) dialog -->
+    <string name="dialog_force_login_title">Already logged in</string>
+    <string name="dialog_force_login_message">You are already logged in on another device. If you continue, the other device will be logged out.</string>
+    <string name="dialog_force_login_positive">Continue</string>
+    <string name="dialog_force_login_negative">Cancel</string>
+
+    <!-- Home screen -->
+    <string name="home_hello">Hello,</string>
+    <string name="greeting_morning">Good Morning!</string>
+    <string name="greeting_afternoon">Good Afternoon!</string>
+    <string name="greeting_evening">Good Evening!</string>
+    <string name="cd_profile_image">Profile photo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_greeting_illustration">Books illustration</string>
+    <string name="cd_feature_icon">Feature</string>
+    <string name="home_chip_section">Section</string>
+    <string name="home_chip_batch">Batch</string>
+
+    <string name="feature_timetable">Timetable</string>
+    <string name="feature_my_classes">My Classes</string>
+    <string name="feature_send_notification">Send Notification</string>
+    <string name="feature_my_task">My Task</string>
+    <string name="feature_student_reports">Student Reports</string>
+    <string name="feature_leave_requests">Leave / Perm Requests</string>
+    <string name="feature_coming_soon">%1$s is coming soon</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Attendance</string>
+    <string name="nav_edit">Homework</string>
+
+    <!-- Leave / Permission screen -->
+    <string name="leave_title">Leave &amp; Permission</string>
+    <string name="leave_requests_count">%1$d requests</string>
+    <string name="leave_filter_all">All</string>
+    <string name="leave_filter_pending">Pending</string>
+    <string name="leave_filter_approved">Approved</string>
+    <string name="leave_filter_rejected">Rejected</string>
+    <string name="leave_status_pending">Pending</string>
+    <string name="leave_status_approved">Approved</string>
+    <string name="leave_status_rejected">Rejected</string>
+    <string name="leave_from">FROM</string>
+    <string name="leave_to">TO</string>
+    <string name="leave_reason">REASON</string>
+    <string name="leave_empty">No leave requests yet</string>
+    <string name="cd_add_request">New request</string>
+
+    <!-- New leave request -->
+    <string name="nr_title">New Request</string>
+    <string name="nr_type">Type</string>
+    <string name="nr_type_full">Full Day</string>
+    <string name="nr_type_half">Half Day</string>
+    <string name="nr_type_permission">Permission</string>
+    <string name="nr_from">From</string>
+    <string name="nr_date">Date</string>
+    <string name="nr_to">To</string>
+    <string name="nr_date_hint">dd/mm/yyyy</string>
+    <string name="nr_reason">Reason</string>
+    <string name="nr_reason_hint">Type your reason…</string>
+    <string name="nr_submit">Submit Request</string>
+    <string name="nr_success">Leave request sent successfully</string>
+
+    <!-- Send Notification screen -->
+    <string name="send_title">Send Notification</string>
+    <string name="send_section_recipients">1 · RECIPIENTS</string>
+    <string name="send_section_message">2 · MESSAGE</string>
+    <string name="send_class_label">Class / Standard</string>
+    <string name="send_class_hint">Select a class…</string>
+    <string name="send_empty_students_title">Pick a class to see students</string>
+    <string name="send_empty_students_sub">Students of the selected class will appear here.</string>
+    <string name="send_all_students">All students</string>
+    <string name="send_all_students_sub">Everyone in this class</string>
+    <string name="send_customize">Customize</string>
+    <string name="send_customize_sub">Pick specific students</string>
+    <string name="send_edit_selection">Edit selection</string>
+    <string name="send_title_label">Title</string>
+    <string name="send_title_hint">e.g. Homework reminder</string>
+    <string name="send_message_label">Message</string>
+    <string name="send_message_hint">Write the notification message…</string>
+    <string name="send_attach_title">Attach a file</string>
+    <string name="send_attach_sub">Optional · PDF or image</string>
+    <string name="send_recipients_selected">%1$d selected</string>
+    <string name="send_no_recipients">No recipients yet</string>
+    <string name="send_select_students">Select students above</string>
+    <string name="send_recipients_count">%1$d recipients</string>
+    <string name="send_add_message">Add a title &amp; message</string>
+    <string name="send_ready">Ready to send</string>
+    <string name="send_action">Send</string>
+    <string name="send_success">Notification sent successfully</string>
+    <string name="send_count_format">%1$d/%2$d</string>
+    <string name="cd_remove_attachment">Remove attachment</string>
+    <string name="sheet_select_class">Select a class</string>
+    <string name="sheet_select_students">Select students</string>
+    <string name="sheet_search_students">Search students</string>
+    <string name="sheet_selected_count">%1$d of %2$d selected</string>
+    <string name="sheet_done">Done</string>
+
+    <!-- Tasks screen -->
+    <string name="tasks_title">Your Tasks</string>
+    <string name="tasks_empty">No tasks assigned</string>
+    <string name="task_status_pending">Pending</string>
+    <string name="task_status_completed">Completed</string>
+    <string name="task_status_incomplete">Incompleted</string>
+    <string name="task_assigned">Assigned</string>
+    <string name="task_final">Due date</string>
+    <string name="task_remarks_label">Remarks</string>
+
+    <!-- Tasks: filters, badges, actions -->
+    <string name="task_filter_all">All</string>
+    <string name="task_filter_pending">Pending</string>
+    <string name="task_filter_completed">Completed</string>
+    <string name="task_filter_incompleted">Incompleted</string>
+    <string name="task_filter_format">%1$s · %2$d</string>
+    <string name="task_overdue">OVERDUE</string>
+    <string name="task_number_format">#%1$d</string>
+    <string name="task_assigned_caps">ASSIGNED</string>
+    <string name="task_due_caps">DUE</string>
+    <string name="task_action_update">Update status</string>
+    <string name="task_action_mark_complete">Mark complete</string>
+    <string name="task_action_view">View remarks</string>
+    <string name="task_remarks_display">✏️ %1$s</string>
+
+    <!-- Tasks: report bottom sheet -->
+    <string name="sheet_task_number">Task #%1$d</string>
+    <string name="sheet_your_remarks">Your remarks</string>
+    <string name="sheet_remarks_hint">Add notes about this task…</string>
+    <string name="sheet_save_complete">Save as Complete</string>
+    <string name="sheet_save_incomplete">Save as Incomplete</string>
+    <string name="sheet_cancel">Cancel</string>
+    <string name="sheet_lock_message">🔒 Task completed — remarks can no longer be edited</string>
+    <string name="error_remarks_required">Remarks is required</string>
+    <string name="report_success">Task updated successfully</string>
+
+    <!-- Profile screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_label_name">Name</string>
+    <string name="profile_label_phone">Phone</string>
+    <string name="profile_label_address">Address</string>
+    <string name="profile_empty_field">Please give your information</string>
+    <string name="profile_logout">Logout</string>
+    <string name="cd_change_photo">Change photo</string>
+    <string name="profile_photo_coming_soon">Photo update coming soon</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Are you sure you want to logout?</string>
+    <string name="logout_confirm_yes">Yes</string>
+    <string name="logout_confirm_cancel">Cancel</string>
+
+    <!-- My Classes screen -->
+    <string name="myclasses_title">My Class Timetable</string>
+    <string name="myclasses_empty">No classes available</string>
+    <string name="myclasses_section">Section %1$s</string>
+
+    <!-- Timetable screen -->
+    <string name="timetable_title">Time Table Details</string>
+    <string name="timetable_day_order">Day order</string>
+    <string name="timetable_from">From</string>
+    <string name="timetable_to">To</string>
+    <string name="timetable_empty">No timetable available</string>
+    <string name="timetable_day_empty">No classes for this day</string>
+    <string name="cd_day_dropdown">Select day</string>
+
+    <!-- Notification screen -->
+    <string name="notification_title">Notification</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_notif_avatar">Sender</string>
+    <string name="notif_empty_message">No notifications yet</string>
+    <string name="notif_avatar_initial">P</string>
+    <string name="placeholder_coming_soon">%1$s — coming soon</string>
+
+    <!-- Attendance screen -->
+    <string name="attendance_title">Attendance</string>
+    <string name="att_date_today">Today · %1$s</string>
+    <string name="att_mark_all_present">Mark all Present</string>
+    <string name="att_submit">Submit Attendance</string>
+    <string name="att_update">Update</string>
+    <string name="att_saved">Saved ✓</string>
+    <string name="att_banner">Editing %1$s · record already submitted</string>
+    <string name="att_update_hint">Tap Update on any row to save that student</string>
+    <string name="att_empty">No students in this class</string>
+    <string name="att_submit_success">Attendance submitted successfully</string>
+    <string name="att_update_success">Attendance updated</string>
+    <string name="att_status_present">Present</string>
+    <string name="att_status_absent">Absent</string>
+    <string name="att_status_fn">Forenoon Leave</string>
+    <string name="att_status_an">Afternoon Leave</string>
+    <string name="att_status_late">Late</string>
+    <string name="att_summary_format">%1$s %2$d</string>
+    <string name="cd_att_date">Change date</string>
+
+    <!-- Homework screen -->
+    <string name="homework_title">Homework</string>
+    <string name="hw_standard">Standard</string>
+    <string name="hw_subject">Subject</string>
+    <string name="hw_book_type">Book type</string>
+    <string name="hw_chapter">Chapter</string>
+    <string name="hw_required_star">*</string>
+    <string name="hw_select_standard">Select standard</string>
+    <string name="hw_select_subject">Select subject</string>
+    <string name="hw_select_book_type">Select book type</string>
+    <string name="hw_select_chapter">Select chapter</string>
+    <string name="hw_chapter_loading">Loading chapters…</string>
+    <string name="hw_attach_image">Attach image</string>
+    <string name="hw_attach_optional">Optional · one image</string>
+    <string name="hw_choose_file">Choose file…</string>
+    <string name="hw_submission_date">Submission date</string>
+    <string name="hw_select_date">Select submission date</string>
+    <string name="hw_message">Message</string>
+    <string name="hw_message_hint">Add instructions for your students…</string>
+    <string name="hw_mandatory_title">This homework is mandatory</string>
+    <string name="hw_mandatory_sub">Turn on if students are required to do it</string>
+    <string name="hw_assign">Assign homework</string>
+    <string name="hw_success">Homework assigned successfully</string>
+    <string name="hw_counter">%1$d/%2$d</string>
+    <string name="cd_hw_calendar">Submission date</string>
+    <string name="cd_hw_prev_month">Previous month</string>
+    <string name="cd_hw_next_month">Next month</string>
+    <string name="cd_remove_image">Remove image</string>
+    <!-- Validation messages -->
+    <string name="hw_err_standard">Please select a standard.</string>
+    <string name="hw_err_subject">Please select a subject.</string>
+    <string name="hw_err_book_type">Please select a book type.</string>
+    <string name="hw_err_chapter">Please select a chapter.</string>
+    <string name="hw_err_date">Please choose a submission date.</string>
+    <string name="hw_err_message">Please add a message.</string>
+    <string name="hw_error_prefix">⚠ %1$s</string>
+
+    <!-- Student Reports hub -->
+    <string name="student_reports_title">Student Reports</string>
+    <string name="report_attendance">Attendance Report</string>
+    <string name="report_homework">Homework Report</string>
+    <string name="report_chapter">Chapter wise Report</string>
+    <string name="report_test">Take Test Report</string>
+    <string name="cd_report_icon">Report</string>
+
+    <!-- Attendance Report -->
+    <string name="ar_batch_format">Batch : %1$s</string>
+    <string name="ar_class_format">Class : %1$s</string>
+    <string name="ar_month">Month</string>
+    <string name="ar_view_details">View Details</string>
+    <string name="ar_get_pdf">Get PDF</string>
+    <string name="ar_total_days">Total Number of Working Days : %1$s</string>
+    <string name="ar_empty">No attendance records for this month</string>
+    <string name="ar_no_pdf">No PDF available for this month.</string>
+    <string name="ar_pdf_open_failed">Couldn\'t open the PDF.</string>
+    <string name="ar_col_name">Name</string>
+    <string name="ar_col_p">P</string>
+    <string name="ar_col_a">A</string>
+    <string name="ar_col_l">L</string>
+    <string name="ar_col_fna">FNA</string>
+    <string name="ar_col_ana">ANA</string>
+
+    <!-- Homework Report -->
+    <string name="hr_batch">Batch</string>
+    <string name="hr_get_report">Get Report</string>
+    <string name="hr_list_title">Homework List</string>
+    <string name="hr_assigned">Assigned date: %1$s</string>
+    <string name="hr_final">Final date: %1$s</string>
+    <string name="hr_view_all">View All</string>
+    <string name="hr_empty">No homework found for this selection</string>
+    <string name="cd_hr_pdf">Open PDF</string>
+    <string name="hr_view_all_soon">View All is coming soon</string>
+
+    <!-- Homework Details (per-student status) -->
+    <string name="hd_title">Homework Details</string>
+    <string name="hd_status_pending">Pending</string>
+    <string name="hd_status_submitted">Submitted</string>
+    <string name="hd_status_completed">Completed</string>
+    <string name="hd_status_overdue">Overdue</string>
+    <string name="hd_status_rejected">Rejected</string>
+    <string name="hd_view_file">View file</string>
+    <string name="hd_empty">No students found</string>
+    <string name="hd_view_file_soon">View file is coming soon</string>
+
+    <!-- Files review screen -->
+    <string name="fr_title">Files review screen</string>
+    <string name="fr_uploaded_files">%1$s\'s uploaded files</string>
+    <string name="fr_submitted_on">Submitted on: %1$s</string>
+    <string name="fr_incomplete">Incomplete</string>
+    <string name="fr_complete">Complete</string>
+    <string name="fr_no_files">No files uploaded</string>
+    <string name="cd_fr_image">Uploaded file</string>
+
+    <!-- Chapter Wise Report (filter form) -->
+    <string name="cr_title">Chapter Wise Report</string>
+    <string name="cr_class">Class</string>
+    <string name="cr_subject">Subject</string>
+    <string name="cr_book_type">Book Type</string>
+    <string name="cr_chapter">Chapter</string>
+    <string name="cr_select_class">Select Class</string>
+    <string name="cr_select_subject">Select Subject</string>
+    <string name="cr_select_book_type">Select Book Type</string>
+    <string name="cr_select_chapter">Select Chapter</string>
+    <string name="cr_loading">Loading…</string>
+    <string name="cr_search">Search</string>
+    <string name="cr_no_subjects">No subjects available for this class</string>
+    <string name="cr_no_book_types">No book types available for this subject</string>
+    <string name="cr_no_chapters">No chapters available for this selection</string>
+    <string name="cr_search_soon">Chapter Wise Overview is coming soon</string>
+
+    <!-- Chapter Wise Overview (summary) -->
+    <string name="co_title">Chapter Wise Overview</string>
+    <string name="co_class">Class</string>
+    <string name="co_chapter">Chapter</string>
+    <string name="co_overall_summary">Overall Summary</string>
+    <string name="co_total_students">Total Students</string>
+    <string name="co_total_subchapters">Total Subchapters</string>
+    <string name="co_test_attempted">Test Attempted</string>
+    <string name="co_class_average">Class Average</string>
+    <string name="co_average_score">average score</string>
+    <string name="co_flipbook_viewed">Flipbook Viewed</string>
+    <string name="co_video_watched">Video watched</string>
+    <string name="co_percent">%1$d%%</string>
+    <string name="co_individual_report">Get Individual Student Report</string>
+    <string name="co_individual_report_soon">Individual Student Report is coming soon</string>
+
+    <!-- Student Report (per-subchapter progress) -->
+    <string name="sr_title">Student Report</string>
+    <string name="sr_select_student">Select Student</string>
+    <string name="sr_select_student_hint">Select Student</string>
+    <string name="sr_no_students">No students found for this chapter</string>
+    <string name="sr_no_subchapters">No subchapters found for this student</string>
+    <string name="sr_cd_flipbook">Flipbook</string>
+    <string name="sr_cd_video">Story videos</string>
+    <string name="sr_cd_test">Take test</string>
+    <string name="sr_status_complete">Complete</string>
+    <string name="sr_status_incomplete">Incomplete</string>
+    <string name="sr_cd_status_format">%1$s: %2$s</string>
+
+    <!-- Take Test Report -->
+    <string name="ttr_title">Take Test Report</string>
+    <string name="ttr_standard">Standard</string>
+    <string name="ttr_subject">Subject</string>
+    <string name="ttr_book_type">Book Type</string>
+    <string name="ttr_chapter">Chapter</string>
+    <string name="ttr_select_class">Select Class</string>
+    <string name="ttr_select_subject">Select Subject</string>
+    <string name="ttr_select_book_type">Select Book Type</string>
+    <string name="ttr_select_chapter">Select Chapter</string>
+    <string name="ttr_loading">Loading…</string>
+    <string name="ttr_search">Search</string>
+    <string name="ttr_no_subjects">No subjects available for this class</string>
+    <string name="ttr_no_book_types">No book types available for this subject</string>
+    <string name="ttr_no_chapters">No chapters available for this selection</string>
+    <string name="ttr_select_student">Select Student</string>
+    <string name="ttr_select_student_hint">Select Student</string>
+    <string name="ttr_no_students">No students found for this chapter</string>
+    <string name="ttr_no_subchapters">No subchapters found for this student</string>
+    <string name="ttr_legend_beginner">Beginner 0 - 40%</string>
+    <string name="ttr_legend_intermediate">Intermediate 41 - 79%</string>
+    <string name="ttr_legend_master">Master 80 - 100%</string>
+    <string name="ttr_beginner">Beginner</string>
+    <string name="ttr_intermediate">Intermediate</string>
+    <string name="ttr_master">Master</string>
+</resources>

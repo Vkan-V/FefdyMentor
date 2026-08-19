@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Login screen -->
+    <color name="login_title">#EF7B4C</color>
+    <color name="login_subtitle">#1A1A1A</color>
+    <color name="login_label">#1A1A1A</color>
+    <color name="login_hint">#9E9E9E</color>
+    <color name="login_field_stroke">#E4E4E7</color>
+    <color name="login_field_icon">#5A5A5A</color>
+    <color name="login_forgot">#704AFB</color>
+    <color name="login_button_start">#ED78F8</color>
+    <color name="login_button_end">#C77BF0</color>
+    <color name="login_button_text">#FFFFFF</color>
+    <color name="login_header_top">#F3C9A9</color>
+    <color name="login_header_bottom">#E9A987</color>
+
+    <!-- Home screen -->
+    <color name="home_bg">#FFFFFF</color>
+    <color name="home_greeting_card">#F0895C</color>
+    <color name="home_greeting_text">#FFFFFF</color>
+    <color name="home_greeting_text_dim">#FFF1E8</color>
+    <color name="home_icon_tint">#2B2B2B</color>
+    <color name="home_chip_bg">#33FFFFFF</color>
+    <color name="home_chip_text">#FFFFFF</color>
+    <color name="home_card_bg">#FFFFFF</color>
+    <color name="home_card_label">#2B2B2B</color>
+    <color name="date_day_name">#7A7A7A</color>
+    <color name="date_number">#1A1A1A</color>
+    <color name="date_today_bg">#E070D8</color>
+    <color name="date_today_text">#FFFFFF</color>
+    <color name="date_line">#D8D8D8</color>
+    <color name="date_dot">#1A1A1A</color>
+    <color name="bottom_nav_bg">#F0895C</color>
+    <color name="bottom_nav_item">#FFFFFF</color>
+    <color name="avatar_placeholder_bg">#E4E4E7</color>
+
+    <!-- Notification screen -->
+    <color name="notif_screen_bg">#FBF7FC</color>
+    <color name="notif_card_bg">#FFFFFF</color>
+    <color name="notif_avatar_bg">#EF4B2C</color>
+    <color name="notif_avatar_text">#FFFFFF</color>
+    <color name="notif_title">#F5871F</color>
+    <color name="notif_message">#5A5A5A</color>
+    <color name="notif_date_bg">#ECECEC</color>
+    <color name="notif_date_text">#8A8A8A</color>
+    <color name="notif_toolbar_title">#1A1A1A</color>
+    <color name="notif_state_text">#7A7A7A</color>
+    <color name="notif_icon">#1D1B20</color>
+
+    <!-- Leave / Permission screen -->
+    <color name="leave_screen_bg">#F8F3F8</color>
+    <color name="leave_bar_pending">#E2A83C</color>
+    <color name="leave_bar_approved">#3FA457</color>
+    <color name="leave_bar_rejected">#D14B57</color>
+    <color name="leave_fab">#C556D6</color>
+    <color name="type_chip_sel_bg">#F3E9FE</color>
+    <color name="type_chip_sel_stroke">#704AFB</color>
+    <color name="type_chip_sel_text">#704AFB</color>
+    <color name="type_chip_unsel_bg">#FFFFFF</color>
+    <color name="type_chip_unsel_stroke">#E4E1DC</color>
+    <color name="type_chip_unsel_text">#3A3A3A</color>
+
+    <!-- Send Notification screen (accent = project coral primary, links = purple) -->
+    <color name="send_primary">#F0895C</color>
+    <color name="send_on_primary">#FFFFFF</color>
+    <color name="send_link">#704AFB</color>
+    <color name="send_screen_bg">#F2F0EC</color>
+    <color name="send_card_bg">#FFFFFF</color>
+    <color name="send_card_stroke">#E6E3DE</color>
+    <color name="send_section_label">#8A8A8A</color>
+    <color name="send_hint">#9AA0A6</color>
+    <color name="send_text">#1A1A1A</color>
+    <color name="send_text_secondary">#6A6A6A</color>
+    <color name="send_dashed_stroke">#C8C4BD</color>
+    <color name="send_selected_row_bg">#F6F3EE</color>
+    <color name="send_icon_bg">#E8E6E1</color>
+    <color name="send_search_bg">#F1EFEA</color>
+    <color name="send_section_header_bg">#FAF8F4</color>
+
+    <!-- Tasks screen -->
+    <color name="task_description">#1A1A1A</color>
+    <color name="task_id_text">#9AA0A6</color>
+    <color name="task_action_link">#2F6BD6</color>
+    <color name="task_remarks_box_bg">#F1F1F1</color>
+    <color name="task_remarks_box_text">#6A6A6A</color>
+    <color name="task_due_overdue">#C0392B</color>
+    <color name="task_divider">#ECECEC</color>
+    <color name="task_overdue_bg">#FBE0E0</color>
+    <color name="task_overdue_text">#C0392B</color>
+    <color name="filter_chip_sel_bg">#1E1E1E</color>
+    <color name="filter_chip_sel_text">#FFFFFF</color>
+    <color name="filter_chip_unsel_bg">#FFFFFF</color>
+    <color name="filter_chip_unsel_text">#3A3A3A</color>
+    <color name="filter_chip_stroke">#E2E2E2</color>
+    <color name="sheet_complete_bg">#2F7D46</color>
+    <color name="sheet_incomplete_text">#C0392B</color>
+    <color name="sheet_lock_text">#8A8A8A</color>
+    <color name="task_label">#9AA0A6</color>
+    <color name="task_value">#2B2B2B</color>
+    <color name="task_remarks">#5A5A5A</color>
+    <color name="task_pending_bg">#FFE7B3</color>
+    <color name="task_pending_text">#A9761A</color>
+    <color name="task_completed_bg">#D6F0DD</color>
+    <color name="task_completed_text">#2F8F46</color>
+    <color name="task_incomplete_bg">#FAD4D4</color>
+    <color name="task_incomplete_text">#C0392B</color>
+
+    <!-- Profile screen -->
+    <color name="profile_avatar_bg">#E6D9F5</color>
+    <color name="profile_camera_bg">#F0B44E</color>
+    <color name="profile_label">#1A1A1A</color>
+    <color name="profile_value">#2B2B2B</color>
+    <color name="profile_hint">#9AA0A6</color>
+    <color name="profile_field_bg">#FFFFFF</color>
+    <color name="profile_field_stroke">#EDEDED</color>
+
+    <!-- My Classes screen -->
+    <color name="mc_standard">#1A1A1A</color>
+    <color name="mc_section">#6C4BF0</color>
+    <color name="mc_badge_1">#F0895C</color>
+    <color name="mc_badge_2">#67C587</color>
+    <color name="mc_badge_3">#6C7BD6</color>
+    <color name="mc_badge_4">#C264D6</color>
+    <color name="mc_badge_5">#4FC3E8</color>
+    <color name="mc_badge_6">#EC77A6</color>
+
+    <!-- Timetable screen -->
+    <color name="tt_badge">#F0895C</color>
+    <color name="tt_badge_text">#FFFFFF</color>
+    <color name="tt_subject">#1A1A1A</color>
+    <color name="tt_standard">#8A8A8A</color>
+    <color name="tt_time_label">#9AA0A6</color>
+    <color name="tt_time_value">#1A1A1A</color>
+    <color name="tt_label">#1A1A1A</color>
+
+    <!-- Attendance screen -->
+    <color name="att_screen_bg">#F8F3F8</color>
+    <color name="att_card_bg">#FFFFFF</color>
+    <color name="att_name">#1A1A1A</color>
+    <color name="att_toolbar_title">#1A1A1A</color>
+    <color name="att_date_chip_bg">#FBE9DF</color>
+    <color name="att_date_chip_text">#C25A2B</color>
+    <color name="att_banner_bg">#FFF4D6</color>
+    <color name="att_banner_text">#8A6D1F</color>
+    <color name="att_hint_text">#8A8A8A</color>
+    <color name="att_state_text">#7A7A7A</color>
+    <!-- Status colours: P green, A red, FN gold, AN blue, L purple -->
+    <color name="att_present">#3FA457</color>
+    <color name="att_absent">#D9534F</color>
+    <color name="att_fn">#C79A2E</color>
+    <color name="att_an">#4A78C0</color>
+    <color name="att_late">#8E6FB8</color>
+    <color name="att_pill_on">#FFFFFF</color>
+    <color name="att_pill_unsel_stroke">#E4E1DC</color>
+    <color name="att_pill_unsel_text">#6A6A6A</color>
+    <color name="att_summary_stroke">#EBE7E2</color>
+    <color name="att_summary_text">#3A3A3A</color>
+    <color name="att_update_btn">#F0895C</color>
+    <color name="att_saved_text">#3FA457</color>
+
+    <!-- Homework screen -->
+    <color name="hw_screen_bg">#F4F2F7</color>
+    <color name="hw_card_bg">#FFFFFF</color>
+    <color name="hw_label">#1A1A1A</color>
+    <color name="hw_required">#E5484D</color>
+    <color name="hw_field_stroke">#E6E3DE</color>
+    <color name="hw_field_error_stroke">#D9534F</color>
+    <color name="hw_placeholder">#9AA0A6</color>
+    <color name="hw_value">#1A1A1A</color>
+    <color name="hw_chevron">#8A8A8A</color>
+    <color name="hw_attach_border">#F0895C</color>
+    <color name="hw_attach_bg">#FEF3EE</color>
+    <color name="hw_attach_text">#F0895C</color>
+    <color name="hw_toggle_sub">#8A8A8A</color>
+    <color name="hw_error_bg">#FCE7E9</color>
+    <color name="hw_error_text">#C0392B</color>
+    <color name="hw_error_stroke">#F0C3C7</color>
+    <!-- Inline calendar -->
+    <color name="cal_month_title">#1A1A1A</color>
+    <color name="cal_weekday">#9AA0A6</color>
+    <color name="cal_day">#1A1A1A</color>
+    <color name="cal_day_disabled">#C8C8C8</color>
+    <color name="cal_selected_text">#FFFFFF</color>
+    <color name="cal_nav_bg">#F1ECFA</color>
+    <color name="cal_nav_icon">#6A6A6A</color>
+    <color name="cal_nav_icon_disabled">#C8C8C8</color>
+
+    <!-- Student Reports hub -->
+    <color name="report_screen_bg">#F5F4F7</color>
+    <color name="report_title">#1A1A1A</color>
+    <color name="report_label">#1A1A1A</color>
+    <color name="report_icon_panel">#FFFFFF</color>
+    <color name="report_attendance_bg">#EE9E9F</color>
+    <color name="report_homework_bg">#EED89E</color>
+    <color name="report_chapter_bg">#9EEBEE</color>
+    <color name="report_test_bg">#BF9EEE</color>
+
+    <!-- Attendance Report -->
+    <color name="ar_screen_bg">#F5F4F7</color>
+    <color name="ar_readonly_bg">#ECEBEE</color>
+    <color name="ar_readonly_text">#8A8A8A</color>
+    <color name="ar_readonly_stroke">#E0DFE3</color>
+    <color name="ar_field_stroke">#E0DFE3</color>
+    <color name="ar_label">#3A3A3A</color>
+    <color name="ar_button_bg">#F8CBB2</color>
+    <color name="ar_button_text">#1A1A1A</color>
+    <color name="ar_total_text">#3A3A3A</color>
+    <color name="ar_table_header_bg">#F3A67F</color>
+    <color name="ar_table_header_text">#4A2E1E</color>
+    <color name="ar_row_bg">#FFFFFF</color>
+    <color name="ar_row_text">#1A1A1A</color>
+    <color name="ar_state_text">#7A7A7A</color>
+
+    <!-- Homework Report -->
+    <color name="hr_screen_bg">#F5F4F7</color>
+    <color name="hr_peach_bg">#FCEAE0</color>
+    <color name="hr_peach_stroke">#F3D9CC</color>
+    <color name="hr_peach_label">#8A8A8A</color>
+    <color name="hr_peach_value">#1A1A1A</color>
+    <color name="hr_button_bg">#F1936B</color>
+    <color name="hr_button_text">#1A1A1A</color>
+    <color name="hr_card_header_bg">#FCEAE0</color>
+    <color name="hr_accent">#F0895C</color>
+    <color name="hr_card_bg">#FFFFFF</color>
+    <color name="hr_text">#1A1A1A</color>
+    <color name="hr_text_secondary">#6A6A6A</color>
+    <color name="hr_desc_stroke">#E4E1DC</color>
+    <color name="hr_state_text">#7A7A7A</color>
+
+    <!-- Homework Details (per-student status) -->
+    <color name="hd_screen_bg">#F5F4F7</color>
+    <color name="hd_card_bg">#FFFFFF</color>
+    <color name="hd_name">#1A1A1A</color>
+    <color name="hd_pending">#C9920E</color>
+    <color name="hd_submitted">#4A7FB5</color>
+    <color name="hd_completed">#2FA46C</color>
+    <color name="hd_overdue">#E0631C</color>
+    <color name="hd_rejected">#D64545</color>
+    <color name="hd_viewfile_enabled">#2F6BD6</color>
+    <color name="hd_viewfile_disabled">#B7B7B7</color>
+    <color name="hd_state_text">#7A7A7A</color>
+
+    <!-- Files review screen -->
+    <color name="fr_screen_bg">#EDEBE8</color>
+    <color name="fr_card_bg">#FBF7F0</color>
+    <color name="fr_card_stroke">#E2B96A</color>
+    <color name="fr_name">#1A1A1A</color>
+    <color name="fr_book_type">#F0895C</color>
+    <color name="fr_subject">#1A1A1A</color>
+    <color name="fr_chapter">#6A6A6A</color>
+    <color name="fr_submitted_on">#8A8A8A</color>
+    <color name="fr_badge_bg">#F4EFE6</color>
+    <color name="fr_image_bg">#FBF5E4</color>
+    <color name="fr_complete_bg">#E08A5A</color>
+    <color name="fr_incomplete_stroke">#D64545</color>
+    <color name="fr_incomplete_text">#D64545</color>
+    <color name="fr_state_text">#7A7A7A</color>
+
+    <!-- Chapter Wise Report (filter form) -->
+    <color name="cr_screen_bg">#F5F4F7</color>
+    <color name="cr_toolbar_bg">#FFFFFF</color>
+    <color name="cr_title">#1A1A1A</color>
+    <color name="cr_label">#1A1A1A</color>
+    <color name="cr_field_bg">#FFFFFF</color>
+    <color name="cr_field_stroke">#E6E3DE</color>
+    <color name="cr_placeholder">#9AA0A6</color>
+    <color name="cr_value">#1A1A1A</color>
+    <color name="cr_chevron">#B5B5B5</color>
+    <color name="cr_search_bg">#E879F9</color>
+    <color name="cr_search_bg_disabled">#E3DFE6</color>
+    <color name="cr_search_text_enabled">#FFFFFF</color>
+    <color name="cr_search_text_disabled">#9AA0A6</color>
+
+    <!-- Chapter Wise Overview (summary cards) -->
+    <color name="co_card_white">#FFFFFF</color>
+    <color name="co_header_stroke">#ECEAF0</color>
+    <color name="co_divider">#ECEAF0</color>
+    <color name="co_swatch_class">#FDF0E4</color>
+    <color name="co_swatch_chapter">#F0EDFE</color>
+    <color name="co_label">#4A4A4A</color>
+    <color name="co_value">#1A1A1A</color>
+    <color name="co_caption">#6A6A6A</color>
+    <color name="co_state_text">#7A7A7A</color>
+
+    <color name="co_card_students_bg">#F1F7FE</color>
+    <color name="co_card_students_stroke">#DCEAFA</color>
+    <color name="co_card_subchapters_bg">#F2FAF4</color>
+    <color name="co_card_subchapters_stroke">#DDEFE2</color>
+    <color name="co_card_test_bg">#FEF2F4</color>
+    <color name="co_card_test_stroke">#F8DDE3</color>
+    <color name="co_card_average_bg">#F1F7FE</color>
+    <color name="co_card_average_stroke">#DCEAFA</color>
+    <color name="co_card_flipbook_bg">#FEF4EC</color>
+    <color name="co_card_flipbook_stroke">#F8E1CE</color>
+    <color name="co_card_video_bg">#F5F1FE</color>
+    <color name="co_card_video_stroke">#E5DCFA</color>
+
+    <color name="co_bar_test_fill">#E8395E</color>
+    <color name="co_bar_test_track">#FADDE3</color>
+    <color name="co_bar_flipbook_fill">#F0895C</color>
+    <color name="co_bar_flipbook_track">#FBDFCE</color>
+    <color name="co_bar_video_fill">#9B7BEA</color>
+    <color name="co_bar_video_track">#E3DAF8</color>
+
+    <!-- Student Report (per-subchapter progress) -->
+    <color name="sr_number_bg">#EFEBFE</color>
+    <color name="sr_number_text">#7C3AED</color>
+    <color name="sr_name">#1A1A1A</color>
+    <color name="sr_complete_icon">#1E9E57</color>
+    <color name="sr_complete_bg">#DDF3E5</color>
+    <color name="sr_incomplete_icon">#E0435A</color>
+    <color name="sr_incomplete_bg">#FBDCE0</color>
+
+    <!-- Take Test Report mastery pills (legend chips + row status badge) -->
+    <color name="ttr_beginner_bg">#FDE7EA</color>
+    <color name="ttr_beginner_text">#E0435A</color>
+    <color name="ttr_beginner_stroke">#F6C6CD</color>
+    <color name="ttr_intermediate_bg">#FFF6DE</color>
+    <color name="ttr_intermediate_text">#C98A0B</color>
+    <color name="ttr_intermediate_stroke">#F3E0A6</color>
+    <color name="ttr_master_bg">#DDF3E5</color>
+    <color name="ttr_master_text">#1E9E57</color>
+    <color name="ttr_master_stroke">#B9E4C8</color>
+
+    <!-- Feature card icon tints -->
+    <color name="feature_timetable">#EFA6A6</color>
+    <color name="feature_classes">#E8D08A</color>
+    <color name="feature_notification">#9CD9DE</color>
+    <color name="feature_task">#A9DDA0</color>
+    <color name="feature_reports">#A9C6EE</color>
+    <color name="feature_leave">#C9A9EE</color>
+</resources>

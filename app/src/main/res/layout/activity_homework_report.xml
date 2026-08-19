@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hrRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hr_screen_bg">
+
+    <!-- Toolbar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_cr_toolbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:padding="10dp"
+            android:src="@drawable/ic_arrow_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/report_homework"
+            android:textColor="@color/report_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <!-- Batch + Standard row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_hr_peach"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hr_batch"
+                    android:textColor="@color/hr_peach_label"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvBatch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/hr_peach_value"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    tools:text="2025 - 2026" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/fieldStandard"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_hr_peach"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="14dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hw_standard"
+                        android:textColor="@color/hr_peach_label"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/hw_select_standard"
+                        android:textColor="@color/hr_peach_label"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        tools:text="1st Standard" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_arrow_drop_down"
+                    app:tint="@color/hr_peach_label" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Subject -->
+        <TextView style="@style/HwFieldLabel" android:layout_marginTop="20dp" android:text="@string/hw_subject" />
+
+        <LinearLayout android:id="@+id/fieldSubject" style="@style/HwFieldBox">
+            <TextView
+                android:id="@+id/tvSubject"
+                style="@style/HwFieldValue"
+                android:text="@string/hw_select_subject"
+                android:textColor="@color/hw_placeholder" />
+            <ImageView style="@style/HwFieldChevron" />
+        </LinearLayout>
+
+        <!-- Book type -->
+        <TextView style="@style/HwFieldLabel" android:layout_marginTop="18dp" android:text="@string/hw_book_type" />
+
+        <LinearLayout android:id="@+id/fieldBookType" style="@style/HwFieldBox">
+            <TextView
+                android:id="@+id/tvBookType"
+                style="@style/HwFieldValue"
+                android:text="@string/hw_select_book_type"
+                android:textColor="@color/hw_placeholder" />
+            <ImageView style="@style/HwFieldChevron" />
+        </LinearLayout>
+
+        <!-- Chapter -->
+        <TextView style="@style/HwFieldLabel" android:layout_marginTop="18dp" android:text="@string/hw_chapter" />
+
+        <LinearLayout android:id="@+id/fieldChapter" style="@style/HwFieldBox">
+            <TextView
+                android:id="@+id/tvChapter"
+                style="@style/HwFieldValue"
+                android:text="@string/hw_select_chapter"
+                android:textColor="@color/hw_placeholder" />
+            <ProgressBar
+                android:id="@+id/progressChapter"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:visibility="gone" />
+            <ImageView android:id="@+id/chevronChapter" style="@style/HwFieldChevron" />
+        </LinearLayout>
+
+        <!-- Get Report -->
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnGetReport"
+                android:layout_width="wrap_content"
+                android:layout_height="54dp"
+                android:background="@drawable/bg_hr_button"
+                android:minWidth="190dp"
+                android:paddingHorizontal="28dp"
+                android:stateListAnimator="@null"
+                android:text="@string/hr_get_report"
+                android:textAllCaps="false"
+                android:textColor="@color/hr_button_text"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

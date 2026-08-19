@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardBackgroundColor="@color/att_card_bg"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="14dp">
+
+        <!-- Name + per-row action (already-submitted mode only) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/att_name"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                tools:text="Suriya" />
+
+            <TextView
+                android:id="@+id/tvUpdate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_att_update_btn"
+                android:backgroundTint="@color/att_update_btn"
+                android:paddingHorizontal="18dp"
+                android:paddingVertical="7dp"
+                android:text="@string/att_update"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <ProgressBar
+                android:id="@+id/progressUpdate"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:indeterminateTint="@color/att_update_btn"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Status pills -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/pillP" style="@style/AttStatusPill" android:text="P" />
+
+            <TextView android:id="@+id/pillA" style="@style/AttStatusPill" android:layout_marginStart="8dp" android:text="A" />
+
+            <TextView android:id="@+id/pillFn" style="@style/AttStatusPill" android:layout_marginStart="8dp" android:text="FN" />
+
+            <TextView android:id="@+id/pillAn" style="@style/AttStatusPill" android:layout_marginStart="8dp" android:text="AN" />
+
+            <TextView android:id="@+id/pillL" style="@style/AttStatusPill" android:layout_marginStart="8dp" android:text="L" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
