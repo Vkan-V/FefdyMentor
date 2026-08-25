@@ -396,4 +396,27 @@
     <string name="ttr_beginner">Beginner</string>
     <string name="ttr_intermediate">Intermediate</string>
     <string name="ttr_master">Master</string>
+
+    <!-- Notification History -->
+    <string name="nh_title">Notification History</string>
+    <string name="nh_new">New</string>
+    <string name="cd_new_notification">New notification</string>
+    <string name="nh_filter_all">All</string>
+    <string name="nh_filter_unread">Unread pending</string>
+    <string name="nh_meta_format">%1$s · %2$d students</string>
+    <string name="nh_progress_format">%1$d/%2$d read</string>
+    <string name="nh_empty_format">No notifications in %s</string>
+    <string name="nh_empty_hint">Use the arrows above to check another month.</string>
+    <string name="nh_sheet_subtitle_format">%1$s · %2$d students · sent %3$s</string>
+    <string name="nh_sheet_tab_unread_format">Unread %d</string>
+    <string name="nh_sheet_tab_read_format">Read %d</string>
+    <string name="nh_sheet_tab_all_format">All %d</string>
+    <string name="nh_read">Read</string>
+    <string name="nh_unread">Unread</string>
+    <string name="cd_nh_avatar">Student</string>
+    <string name="cd_nh_attachment">Attachment</string>
+    <string name="nh_pdf_label">PDF</string>
+    <string name="nh_img_label">IMG</string>
+    <string name="nh_empty_filtered">No pending notifications for this filter</string>
+    <string name="nh_pdf_open_failed">Unable to open the attached file</string>
 </resources>

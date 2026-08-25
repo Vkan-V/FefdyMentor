@@ -9,7 +9,10 @@ import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.core.mock.MockJson
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.core.network.ApiCaller
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.core.network.NetworkResult
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.dto.NotificationDropdownResponseDto
+import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.dto.NotificationHistoryResponseDto
+import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.mapper.toNotificationHistoryItems
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.mapper.toSendStandards
+import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.domain.model.NotificationHistoryItem
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.domain.model.RecipientMode
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.domain.model.SendStandard
 import com.google.gson.Gson
@@ -47,6 +50,26 @@ class SendNotificationRepository @Inject constructor(
             is NetworkResult.Success ->
                 NetworkResult.Success(result.data.standardList.toSendStandards())
             else -> @Suppress("UNCHECKED_CAST") (result as NetworkResult<List<SendStandard>>)
+        }
+    }
+
+    /** [month] is 1-12 (January = 1); the server infers the year on its own. */
+    suspend fun getHistory(month: Int): NetworkResult<List<NotificationHistoryItem>> {
+        if (MockConfig.ENABLED) {
+            delay(MockConfig.SIMULATED_DELAY_MS)
+            val dto = gson.fromJson(MockJson.NOTIFICATION_HISTORY, NotificationHistoryResponseDto::class.java)
+            return NetworkResult.Success(dto.notificationHistory.toNotificationHistoryItems())
+        }
+
+        val token = preferences.authToken()
+        val userId = preferences.userId()
+        if (token.isNullOrBlank() || userId == null) return NetworkResult.Unauthorized
+
+        val result = apiCaller.commonApiCall { api.getHistory(token, userId, month) }
+        return when (result) {
+            is NetworkResult.Success ->
+                NetworkResult.Success(result.data.notificationHistory.toNotificationHistoryItems())
+            else -> @Suppress("UNCHECKED_CAST") (result as NetworkResult<List<NotificationHistoryItem>>)
         }
     }
 

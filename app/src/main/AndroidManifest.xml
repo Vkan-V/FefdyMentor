@@ -81,6 +81,9 @@
             android:name=".feature.sendnotification.ui.SendNotificationActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".feature.sendnotification.ui.NotificationHistoryActivity"
+            android:exported="false" />
 
         <activity
             android:name=".feature.studentreport.ui.StudentReportActivity"

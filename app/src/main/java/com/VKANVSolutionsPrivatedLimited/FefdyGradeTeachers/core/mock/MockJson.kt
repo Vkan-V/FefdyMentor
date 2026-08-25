@@ -76,6 +76,78 @@ object MockJson {
         }
     """.trimIndent()
 
+    /** Mock ignores the requested month and always returns this fixed sample list. */
+    val NOTIFICATION_HISTORY = """
+        {
+            "notification_history": [
+                {
+                    "standard": "1st std A",
+                    "title": "Annual Day rehearsal",
+                    "message": "Rehearsal moves to 8:30 AM tomorrow. Please send children in white shoes and PT uniform.",
+                    "attachment": "https://picsum.photos/seed/annualday/900/1200.jpg",
+                    "notification_id": 1,
+                    "sent_at": "9:41 AM",
+                    "student_list": [
+                        { "student_name": "Vijay", "read_status": 1 },
+                        { "student_name": "Diya Menon", "read_status": 1 },
+                        { "student_name": "Kavya Pillai", "read_status": 1 },
+                        { "student_name": "Riya Thomas", "read_status": 1 },
+                        { "student_name": "Ishaan Rao", "read_status": 0 },
+                        { "student_name": "Neel Verma", "read_status": 0 }
+                    ]
+                },
+                {
+                    "standard": "1st std A",
+                    "title": "Homework reminder",
+                    "message": "Maths workbook pages 12-14 to be completed and signed by a parent.",
+                    "attachment": "",
+                    "notification_id": 2,
+                    "sent_at": "7:02 AM",
+                    "student_list": [
+                        { "student_name": "Vijay", "read_status": 1 },
+                        { "student_name": "Diya Menon", "read_status": 1 },
+                        { "student_name": "Kavya Pillai", "read_status": 1 },
+                        { "student_name": "Riya Thomas", "read_status": 1 },
+                        { "student_name": "Ishaan Rao", "read_status": 1 },
+                        { "student_name": "Neel Verma", "read_status": 1 }
+                    ]
+                },
+                {
+                    "standard": "1st std A",
+                    "title": "Fee due date extended",
+                    "message": "Term 2 fees can now be paid until 30 August without a late charge.",
+                    "attachment": "https://www.africau.edu/images/default/sample.pdf",
+                    "notification_id": 3,
+                    "sent_at": "4:15 PM",
+                    "student_list": [
+                        { "student_name": "Vijay", "read_status": 1 },
+                        { "student_name": "Diya Menon", "read_status": 1 },
+                        { "student_name": "Kavya Pillai", "read_status": 0 },
+                        { "student_name": "Riya Thomas", "read_status": 0 },
+                        { "student_name": "Ishaan Rao", "read_status": 0 },
+                        { "student_name": "Neel Verma", "read_status": 0 }
+                    ]
+                },
+                {
+                    "standard": "1st std A",
+                    "title": "PTM slot booking open",
+                    "message": "Parent-teacher meeting slots for Term 2 are now open for booking.",
+                    "attachment": "",
+                    "notification_id": 4,
+                    "sent_at": "10:00 AM",
+                    "student_list": [
+                        { "student_name": "Vijay", "read_status": 1 },
+                        { "student_name": "Diya Menon", "read_status": 0 },
+                        { "student_name": "Kavya Pillai", "read_status": 0 },
+                        { "student_name": "Riya Thomas", "read_status": 0 },
+                        { "student_name": "Ishaan Rao", "read_status": 0 },
+                        { "student_name": "Neel Verma", "read_status": 0 }
+                    ]
+                }
+            ]
+        }
+    """.trimIndent()
+
     val YOUR_TASKS = """
         {
             "task_list": [

@@ -1,6 +1,7 @@
 package com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data
 
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.dto.NotificationDropdownResponseDto
+import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.dto.NotificationHistoryResponseDto
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.data.dto.SendNotificationResponseDto
 import okhttp3.MultipartBody
 import okhttp3.RequestBody
@@ -19,6 +20,14 @@ interface SendNotificationApi {
         @Query("accesstoken") accessToken: String,
         @Query("userid") userId: Int,
     ): Response<NotificationDropdownResponseDto>
+
+    /** [month] is 1-12 (January = 1); the server infers the year on its own. */
+    @GET("notification/History")
+    suspend fun getHistory(
+        @Query("accesstoken") accessToken: String,
+        @Query("userid") userId: Int,
+        @Query("month") month: Int,
+    ): Response<NotificationHistoryResponseDto>
 
     /**
      * Multipart send. Text fields (accesstoken, standard_id, student_ids, title, message) go

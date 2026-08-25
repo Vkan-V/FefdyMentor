@@ -1,11 +1,13 @@
 package com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.ui
 
+import android.app.Activity
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.provider.OpenableColumns
 import android.view.ViewGroup
 import android.view.WindowManager
+import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.core.view.ViewCompat
@@ -193,12 +195,13 @@ class SendNotificationActivity : BaseActivity<ActivitySendNotificationBinding>()
         when (state) {
             is UiState.Loading -> setSending(true)
             is UiState.Success -> {
+                // Notification History (which launched us) refreshes off RESULT_OK — no
+                // point resetting the form and staying open, so this screen closes itself.
                 setSending(false)
-                binding.etTitle.setText("")
-                binding.etMessage.setText("")
-                viewModel.resetForm()
-                binding.sendRoot.showTimedSnackbar(R.string.send_success)
+                Toast.makeText(this, R.string.send_success, Toast.LENGTH_SHORT).show()
                 viewModel.onSendHandled()
+                setResult(Activity.RESULT_OK)
+                finish()
             }
             is UiState.Error -> {
                 setSending(false)

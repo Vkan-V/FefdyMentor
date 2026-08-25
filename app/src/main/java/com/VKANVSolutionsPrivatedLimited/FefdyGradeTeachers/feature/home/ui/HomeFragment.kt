@@ -32,7 +32,7 @@ import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.myclasses.ui
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.notification.ui.NotificationActivity
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.profile.domain.model.Profile
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.profile.ui.ProfileActivity
-import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.ui.SendNotificationActivity
+import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.sendnotification.ui.NotificationHistoryActivity
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.studentreport.ui.StudentReportActivity
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.tasks.ui.TaskActivity
 import com.VKANVSolutionsPrivatedLimited.FefdyGradeTeachers.feature.timetable.ui.TimetableActivity
@@ -168,7 +168,9 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>() {
             R.string.feature_my_task ->
                 startActivity(Intent(requireContext(), TaskActivity::class.java))
             R.string.feature_send_notification ->
-                startActivity(Intent(requireContext(), SendNotificationActivity::class.java))
+                // History-first: this tile now opens the sent-notifications list; "+New"
+                // on that screen is what actually opens the compose screen.
+                startActivity(Intent(requireContext(), NotificationHistoryActivity::class.java))
             R.string.feature_leave_requests ->
                 startActivity(Intent(requireContext(), LeaveActivity::class.java))
             R.string.feature_student_reports ->

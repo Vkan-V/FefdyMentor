@@ -325,6 +325,38 @@
     <color name="ttr_master_text">#1E9E57</color>
     <color name="ttr_master_stroke">#B9E4C8</color>
 
+    <!-- Notification History -->
+    <color name="nh_screen_bg">#F5F4F7</color>
+    <color name="nh_toolbar_title">#1A1A1A</color>
+    <color name="nh_new_bg">#F0895C</color>
+    <color name="nh_new_text">#FFFFFF</color>
+    <color name="nh_card_bg">#FFFFFF</color>
+    <color name="nh_title">#1A1A1A</color>
+    <color name="nh_message">#5A5A5A</color>
+    <color name="nh_sent_at">#9AA0A6</color>
+    <color name="nh_meta_chip_bg">#ECECEC</color>
+    <color name="nh_meta_chip_text">#5A5A5A</color>
+    <color name="nh_attach_border">#F0895C</color>
+    <color name="nh_attach_bg">#FEF3EE</color>
+    <color name="nh_attach_text">#F0895C</color>
+    <color name="nh_progress_track">#ECECEC</color>
+    <color name="nh_progress_fill">#F0895C</color>
+    <color name="nh_read_dot">#3FA457</color>
+    <color name="nh_read_text">#3FA457</color>
+    <color name="nh_unread_dot">#E0435A</color>
+    <color name="nh_unread_text">#E0435A</color>
+    <color name="nh_avatar_bg">#E4E4E7</color>
+    <color name="nh_avatar_text">#5A5A5A</color>
+    <color name="nh_state_text">#7A7A7A</color>
+    <color name="nh_state_hint">#9AA0A6</color>
+    <color name="nh_tab_sel_bg">#FCEAE0</color>
+    <color name="nh_tab_sel_text">#F0895C</color>
+    <color name="nh_tab_unsel_bg">#FFFFFF</color>
+    <color name="nh_tab_unsel_stroke">#E4E1DC</color>
+    <color name="nh_tab_unsel_text">#6A6A6A</color>
+    <color name="nh_sheet_divider">#ECECEC</color>
+    <color name="nh_chevron">#B5B5B5</color>
+
     <!-- Feature card icon tints -->
     <color name="feature_timetable">#EFA6A6</color>
     <color name="feature_classes">#E8D08A</color>
